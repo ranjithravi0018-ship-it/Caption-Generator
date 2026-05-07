@@ -1,0 +1,41 @@
+/* Navbar Styles */
+.navbar {
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%) !important;
+  padding: 15px 0;
+}
+
+.navbar-brand {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: white !important;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar-brand:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+.nav-link {
+  transition: all 0.3s ease;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9) !important;
+  padding: 8px 15px;
+  border-radius: 8px;
+  margin: 0 5px;
+}
+
+.nav-link:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: white !important;
+}
+
+.nav-link.active {
+  background: rgba(255, 255, 255, 0.3);
+  color: white !important;
+}

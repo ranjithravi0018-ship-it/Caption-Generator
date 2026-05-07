@@ -1,0 +1,74 @@
+/* App Styles */
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+}
+
+.app-container {
+  animation: fadeIn 0.5s ease-in;
+  min-height: calc(100vh - 70px);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Global Button Styles */
+.btn {
+  transition: all 0.3s ease;
+  font-weight: 600;
+  border-radius: 10px;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Global Badge Styles */
+.badge {
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 20px;
+}
+
+/* Form Controls */
+.form-control,
+.form-select {
+  border-radius: 12px;
+  border: 2px solid #e1e8ed;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #667eea;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #764ba2;
+}
